@@ -1,0 +1,32 @@
+{
+  "xai_api_key": {
+    "type": "string",
+    "default": "",
+    "description": "XAI API Key，从 https://console.x.ai 获取"
+  },
+  "default_model": {
+    "type": "string",
+    "default": "grok-4-1-fast-reasoning",
+    "description": "默认使用的模型名称，推荐: grok-4-1-fast-reasoning 或 grok-4-1-reasoning"
+  },
+  "timeout": {
+    "type": "int",
+    "default": 60,
+    "description": "API 请求超时时间（秒）"
+  },
+  "http_proxy": {
+    "type": "string",
+    "default": "",
+    "description": "HTTP 代理地址，例如：http://127.0.0.1:7890"
+  },
+  "https_proxy": {
+    "type": "string",
+    "default": "",
+    "description": "HTTPS 代理地址，默认与 http_proxy 相同"
+  },
+  "system_prompt": {
+    "type": "string",
+    "default": "You are a helpful AI assistant with access to real-time search capabilities. Use the search results to provide accurate, up-to-date information. Always cite your sources when providing information from web or X searches.",
+    "description": "系统提示词，用于指导模型如何使用搜索工具"
+  }
+}
